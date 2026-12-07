@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/reviews-carousel",
+  "branch": "main",
+  "title": "Reviews Carousel",
+  "description": "Testimonial carousel component: step through customer reviews with next, previous and random controls.",
+  "accent": "#e67700",
+  "app": "https://sairohitp.github.io/reviews-carousel/"
+}
